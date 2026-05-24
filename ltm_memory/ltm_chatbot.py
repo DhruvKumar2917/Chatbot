@@ -175,7 +175,28 @@ with PostgresStore.from_conn_string(DB_URI) as store:
     print("\n--- Stored Memories (from Postgres) ---")
     for it in store.search(("user", "u1", "details")):
         print(it.value["data"])
+# ----------------------------
+# 5) Use PostgresStore (PERSISTENT LTM)
+# ----------------------------
+DB_URI = "postgresql://postgres:postgres@localhost:5442/postgres?sslmode=disable"
 
+with PostgresStore.from_conn_string(DB_URI) as store:
+    # IMPORTANT: run ONCE the first time you use this database
+    store.setup()
+
+    graph = builder.compile(store=store)
+
+    config = {"configurable": {"user_id": "u1"}}
+
+    graph.invoke({"messages": [{"role": "user", "content": "Hi, my name is Nitish"}]}, config)
+    graph.invoke({"messages": [{"role": "user", "content": "I teach AI on YouTube"}]}, config)
+
+    out = graph.invoke({"messages": [{"role": "user", "content": "Explain GenAI simply"}]}, config)
+    print(out["messages"][-1].content)
+
+    print("\n--- Stored Memories (from Postgres) ---")
+    for it in store.search(("user", "u1", "details")):
+        print(it.value["data"])
         
 
 # ----------------------------
