@@ -193,23 +193,17 @@ preprocess("I've already! wasn't <b>done</b>?")
 new_df['question1'] = new_df['question1'].apply(preprocess)
 new_df['question2'] = new_df['question2'].apply(preprocess)
 new_df.head()
-id	qid1	qid2	question1	question2	is_duplicate
-398782	398782	496695	532029	what is the best marketing automation tool for...	what is the best marketing automation tool for...	1
-115086	115086	187729	187730	i am poor but i want to invest what should i do	i am quite poor and i want to be very rich wh...	0
-327711	327711	454161	454162	i am from india and live abroad i met a guy f...	t i e t to thapar university to thapar univers...	0
-367788	367788	498109	491396	why do so many people in the u s hate the sou...	my boyfriend doesnt feel guilty when he hurts ...	0
-151235	151235	237843	50930	consequences of bhopal gas tragedy	what was the reason behind the bhopal gas tragedy	0
+
+
+
 new_df['q1_len'] = new_df['question1'].str.len() 
 new_df['q2_len'] = new_df['question2'].str.len()
 new_df['q1_num_words'] = new_df['question1'].apply(lambda row: len(row.split(" ")))
 new_df['q2_num_words'] = new_df['question2'].apply(lambda row: len(row.split(" ")))
 new_df.head()
-id	qid1	qid2	question1	question2	is_duplicate	q1_len	q2_len	q1_num_words	q2_num_words
-398782	398782	496695	532029	what is the best marketing automation tool for...	what is the best marketing automation tool for...	1	75	76	13	13
-115086	115086	187729	187730	i am poor but i want to invest what should i do	i am quite poor and i want to be very rich wh...	0	48	56	13	16
-327711	327711	454161	454162	i am from india and live abroad i met a guy f...	t i e t to thapar university to thapar univers...	0	104	119	28	21
-367788	367788	498109	491396	why do so many people in the u s hate the sou...	my boyfriend doesnt feel guilty when he hurts ...	0	58	145	14	32
-151235	151235	237843	50930	consequences of bhopal gas tragedy	what was the reason behind the bhopal gas tragedy	0	34	49	5	9
+
+
+
 def common_words(row):
     w1 = set(map(lambda word: word.lower().strip(), row['question1'].split(" ")))
     w2 = set(map(lambda word: word.lower().strip(), row['question2'].split(" ")))    
