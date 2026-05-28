@@ -500,63 +500,7 @@ tsne3d = TSNE(
     verbose=2,
     angle=0.5
 ).fit_transform(X)
-[t-SNE] Computing 91 nearest neighbors...
-[t-SNE] Indexed 30000 samples in 0.275s...
-[t-SNE] Computed neighbors for 30000 samples in 4.441s...
-[t-SNE] Computed conditional probabilities for sample 1000 / 30000
-[t-SNE] Computed conditional probabilities for sample 2000 / 30000
-[t-SNE] Computed conditional probabilities for sample 3000 / 30000
-[t-SNE] Computed conditional probabilities for sample 4000 / 30000
-[t-SNE] Computed conditional probabilities for sample 5000 / 30000
-[t-SNE] Computed conditional probabilities for sample 6000 / 30000
-[t-SNE] Computed conditional probabilities for sample 7000 / 30000
-[t-SNE] Computed conditional probabilities for sample 8000 / 30000
-[t-SNE] Computed conditional probabilities for sample 9000 / 30000
-[t-SNE] Computed conditional probabilities for sample 10000 / 30000
-[t-SNE] Computed conditional probabilities for sample 11000 / 30000
-[t-SNE] Computed conditional probabilities for sample 12000 / 30000
-[t-SNE] Computed conditional probabilities for sample 13000 / 30000
-[t-SNE] Computed conditional probabilities for sample 14000 / 30000
-[t-SNE] Computed conditional probabilities for sample 15000 / 30000
-[t-SNE] Computed conditional probabilities for sample 16000 / 30000
-[t-SNE] Computed conditional probabilities for sample 17000 / 30000
-[t-SNE] Computed conditional probabilities for sample 18000 / 30000
-[t-SNE] Computed conditional probabilities for sample 19000 / 30000
-[t-SNE] Computed conditional probabilities for sample 20000 / 30000
-[t-SNE] Computed conditional probabilities for sample 21000 / 30000
-[t-SNE] Computed conditional probabilities for sample 22000 / 30000
-[t-SNE] Computed conditional probabilities for sample 23000 / 30000
-[t-SNE] Computed conditional probabilities for sample 24000 / 30000
-[t-SNE] Computed conditional probabilities for sample 25000 / 30000
-[t-SNE] Computed conditional probabilities for sample 26000 / 30000
-[t-SNE] Computed conditional probabilities for sample 27000 / 30000
-[t-SNE] Computed conditional probabilities for sample 28000 / 30000
-[t-SNE] Computed conditional probabilities for sample 29000 / 30000
-[t-SNE] Computed conditional probabilities for sample 30000 / 30000
-[t-SNE] Mean sigma: 0.080413
-[t-SNE] Computed conditional probabilities in 1.122s
-[t-SNE] Iteration 50: error = 111.1719971, gradient norm = 0.0000138 (50 iterations in 20.004s)
-[t-SNE] Iteration 100: error = 91.1798019, gradient norm = 0.0017591 (50 iterations in 19.439s)
-[t-SNE] Iteration 150: error = 84.6319427, gradient norm = 0.0006895 (50 iterations in 15.103s)
-[t-SNE] Iteration 200: error = 82.8083496, gradient norm = 0.0004047 (50 iterations in 15.301s)
-[t-SNE] Iteration 250: error = 81.8900223, gradient norm = 0.0002859 (50 iterations in 15.418s)
-[t-SNE] KL divergence after 250 iterations with early exaggeration: 81.890022
-[t-SNE] Iteration 300: error = 3.4773552, gradient norm = 0.0007914 (50 iterations in 16.927s)
-[t-SNE] Iteration 350: error = 2.8836937, gradient norm = 0.0003790 (50 iterations in 20.553s)
-[t-SNE] Iteration 400: error = 2.5126171, gradient norm = 0.0002163 (50 iterations in 20.167s)
-[t-SNE] Iteration 450: error = 2.2681584, gradient norm = 0.0001394 (50 iterations in 20.472s)
-[t-SNE] Iteration 500: error = 2.0980639, gradient norm = 0.0000967 (50 iterations in 20.157s)
-[t-SNE] Iteration 550: error = 1.9732181, gradient norm = 0.0000713 (50 iterations in 20.644s)
-[t-SNE] Iteration 600: error = 1.8773254, gradient norm = 0.0000550 (50 iterations in 20.257s)
-[t-SNE] Iteration 650: error = 1.8016201, gradient norm = 0.0000439 (50 iterations in 20.452s)
-[t-SNE] Iteration 700: error = 1.7404836, gradient norm = 0.0000365 (50 iterations in 20.603s)
-[t-SNE] Iteration 750: error = 1.6899711, gradient norm = 0.0000309 (50 iterations in 20.436s)
-[t-SNE] Iteration 800: error = 1.6476704, gradient norm = 0.0000272 (50 iterations in 20.163s)
-[t-SNE] Iteration 850: error = 1.6120654, gradient norm = 0.0000230 (50 iterations in 20.521s)
-[t-SNE] Iteration 900: error = 1.5817146, gradient norm = 0.0000204 (50 iterations in 20.357s)
-[t-SNE] Iteration 950: error = 1.5553770, gradient norm = 0.0000191 (50 iterations in 20.267s)
-[t-SNE] Iteration 1000: error = 1.5329063, gradient norm = 0.0000174 (50 iterations in 20.401s)
-[t-SNE] KL divergence after 1000 iterations: 1.532906
+
 import plotly.graph_objs as go
 import plotly.tools as tls
 import plotly.offline as py
